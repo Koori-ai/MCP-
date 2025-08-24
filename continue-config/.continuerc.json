@@ -1,0 +1,18 @@
+{
+  "disableIndexing": true,
+  "models": [
+    {
+      "title": "Llama 3.1 8B",
+      "provider": "ollama",
+      "model": "llama3.1:8b"
+    }
+  ],
+  "mcpServers": {
+    "sentiment-analysis": {
+      "transport": {
+        "type": "sse",
+        "url": "https://reply2susi-mcp-e2e-app.hf.space/gradio_api/mcp/sse"
+      }
+    }
+  }
+}

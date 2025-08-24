@@ -1,0 +1,6 @@
+# Local AI Dependencies
+nltk==3.9.1
+textblob==0.17.1
+
+# Development Tools
+jupyter==1.0.0
