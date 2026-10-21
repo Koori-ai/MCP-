@@ -98,20 +98,8 @@ mcp-demo/
 - **Libraries**: NLTK (VADER), TextBlob, Gradio
 - **Tools**: VS Code, Git
 
-## 💡 Key Learnings
 
-1. **MCP Server Development**: Built and deployed a working MCP server
-2. **Local AI Integration**: Integrated local models with IDE tooling
-3. **Comparative Analysis**: Tested different sentiment analysis approaches
-4. **Architecture Comparison**: Understanding local vs remote AI trade-offs
 
-## 🎯 Interview Highlights
-
-- **Full MCP implementation** from server creation to client integration
-- **Hands-on experience** with local AI models (Ollama/Llama)
-- **Real-world testing** with quantitative comparisons
-- **Production deployment** on cloud infrastructure
-- **IDE integration** with Continue for AI-assisted development
 
 ## 📈 Results Summary
 
